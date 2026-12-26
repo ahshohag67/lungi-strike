@@ -1,0 +1,5 @@
+{
+  "name": "Strike Zone — Battle Royale FPS/TPS",
+  "description": "Browser-based 3D Battle Royale FPS/TPS shooter built with Three.js.",
+  "requestFramePermissions": []
+}
