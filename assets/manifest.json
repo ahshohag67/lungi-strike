@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "enabled": true,
+  "basePath": "./assets",
+  "mobile": {
+    "maxAnisotropy": 4,
+    "castShadows": true,
+    "receiveShadows": true
+  },
+  "textures": {
+    "ground": {
+      "map": "textures/ground_albedo.jpg",
+      "normalMap": "textures/ground_normal.jpg",
+      "roughnessMap": "textures/ground_roughness.jpg",
+      "repeat": [
+        18,
+        18
+      ]
+    },
+    "concrete": {
+      "map": "textures/concrete_albedo.jpg",
+      "normalMap": "textures/concrete_normal.jpg",
+      "roughnessMap": "textures/concrete_roughness.jpg",
+      "repeat": [
+        2,
+        2
+      ]
+    },
+    "crate": {
+      "map": "textures/wood_albedo.jpg",
+      "normalMap": "textures/wood_normal.jpg",
+      "roughnessMap": "textures/wood_roughness.jpg",
+      "repeat": [
+        1,
+        1
+      ]
+    },
+    "steel": {
+      "map": "textures/steel_albedo.jpg",
+      "normalMap": "textures/steel_normal.jpg",
+      "roughnessMap": "textures/steel_roughness.jpg",
+      "repeat": [
+        1,
+        1
+      ]
+    },
+    "sandbag": {
+      "map": "textures/fabric_albedo.jpg",
+      "normalMap": "textures/fabric_normal.jpg",
+      "roughnessMap": "textures/fabric_roughness.jpg",
+      "repeat": [
+        2,
+        1
+      ]
+    }
+  },
+  "models": {
+    "m4a1": {
+      "url": "models/m4a1.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mp5": {
+      "url": "models/mp5.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "m870": {
+      "url": "models/m870.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "awm": {
+      "url": "models/awm.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scar": {
+      "url": "models/scar.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "vector": {
+      "url": "models/vector.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "jeep": {
+      "url": "models/jeep.glb",
+      "scale": 1,
+      "rotY": -0.55,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "heli": {
+      "url": "models/heli.glb",
+      "scale": 1,
+      "rotY": -0.7,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "soldier": {
+      "url": "models/soldier.glb",
+      "scale": 1,
+      "rotY": 0,
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}
